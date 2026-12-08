@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FitZoneAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd02f96293a8715c5b4bb5322cd98f64326a6b0a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a29bebd7851859d3df20c1fc53969c3643590df")]
 [assembly: System.Reflection.AssemblyProductAttribute("FitZoneAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FitZoneAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

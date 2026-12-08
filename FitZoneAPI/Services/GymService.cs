@@ -12,6 +12,11 @@ namespace FitZoneAPI.Services
     {
         private readonly IGymRepository _gymRepository;
         private readonly IMapper _mapper;
+        public GymService(IGymRepository gymRepository, IMapper mapper)
+        {
+            _gymRepository = gymRepository;
+            _mapper = mapper;
+        }
 
         public async Task<List<Gym>> GetAllGymsAsync()
         {

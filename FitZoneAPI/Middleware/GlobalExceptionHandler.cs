@@ -25,13 +25,11 @@ namespace FitZoneAPI.Middleware
             httpContext.Response.StatusCode = statusCode;
             httpContext.Response.ContentType = "application/json";
 
-            var response = new 
+            var response = new
             {
                 success = false,
                 statusCode = statusCode,
-                message = statusCode == 500
-                    ? "An unexpected error occurred."
-                    : exception.Message
+                message = exception.Message
             };
 
             await httpContext.Response.WriteAsJsonAsync(response, cancellationToken);

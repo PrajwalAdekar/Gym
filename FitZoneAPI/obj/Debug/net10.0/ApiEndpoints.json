@@ -11,7 +11,7 @@
   },
   {
     "ContainingType": "FitZoneAPI.Controllers.GymController",
-    "Method": "AddGym",
+    "Method": "CreateGym",
     "RelativePath": "api/gym",
     "HttpMethod": "POST",
     "IsController": true,

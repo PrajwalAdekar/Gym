@@ -23,7 +23,7 @@ namespace FitZoneAPI.Controllers
 
         public GymController(IGymService gymService)
         {
-            gymService = _gymService;
+            _gymService = gymService;
         }
 
         [HttpGet]
@@ -55,14 +55,14 @@ namespace FitZoneAPI.Controllers
         public async Task<ActionResult> UpdateGym(int id, GymUpdateDTO gymUpdateDTO)
         {
             var gym = await _gymService.UpdateGymAsync(id, gymUpdateDTO);
-            return Ok(UpdateGym);
+            return Ok(gym);
         }
         [HttpDelete("{id:int}")]
         public async Task<ActionResult> DeleteGym(int id)
         {
             await _gymService.DeleteGymByIdAsync(id);
 
-            return NoContent();
+            return Ok(new { message = $"Gym '{id}' deleted successfully." });
         }
 
     }
