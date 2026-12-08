@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "FitZoneAPI.Controllers.GymController",
+    "Method": "GetGym",
+    "RelativePath": "api/gym",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FitZoneAPI.Controllers.GymController",
+    "Method": "AddGym",
+    "RelativePath": "api/gym",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "gymCreateDTO",
+        "Type": "FitZoneAPI.DTO.Gym.GymCreateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FitZoneAPI.Controllers.GymController",
+    "Method": "GetGymById",
+    "RelativePath": "api/gym/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FitZoneAPI.Controllers.GymController",
+    "Method": "UpdateGym",
+    "RelativePath": "api/gym/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "gymUpdateDTO",
+        "Type": "FitZoneAPI.DTO.Gym.GymUpdateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FitZoneAPI.Controllers.GymController",
+    "Method": "DeleteGym",
+    "RelativePath": "api/gym/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
